@@ -5,13 +5,15 @@ nav_exclude: false
 has_toc: true
 ---
 
+How-to guides for the NHBC Media and Creative Arts Ministry teams.
+
 # Table of Contents
 {: .no_toc }
 
 1. TOC
 {:toc}
 
-# Getting Started
+# Planning Center
 
 ## What is Planning Center Services?
 
@@ -19,7 +21,7 @@ Planning Center Services is a web-based church management software that helps or
 
 [Back to Table of Contents](#table-of-contents)
 
-## Signing In To Planning Center Services
+## How to Sign In
 
 Getting started is easy! Here's what you need to do:
 
@@ -42,7 +44,7 @@ Need help? Just ask Jacob!
 
 [Back to Table of Contents](#table-of-contents)
 
-## Ways To Use Planning Center Services
+## Ways to Use Planning Center
 
 You can use Planning Center Services in two ways:
 
@@ -73,7 +75,7 @@ Having both options available will make your experience much better. Here's why:
 - Setting up new services
 
 **The phone app is perfect for:**
-- Checking your schedule on
+- Checking your schedule online
 - Listening to upcoming songs
 - Making quick changes
 - Getting instant reminders about your upcoming events
@@ -112,8 +114,6 @@ Follow these simple steps:
 
 [Back to Table of Contents](#table-of-contents)
 
-# Media (Images and Videos)
-
 ## How to Upload an Image or Video
 
 Want to add photos or videos to a service? No problem! Here’s how you can do it step by step.
@@ -128,7 +128,7 @@ Want to add photos or videos to a service? No problem! Here’s how you can do i
 
 2. **Log in to Planning Center Services Website**
 
-   * Go to [services.planningcenteronline.com](https://services.planningcenteronline.com) and sign in. If you need help signing in, see the [Signing In To Planning Center Services](#signing-in-to-planning-center-services) section above.
+   * Go to [services.planningcenteronline.com](https://services.planningcenteronline.com) and sign in. If you need help signing in, see the [How to Sign In](#how-to-sign-in) section above.
    * Once logged in, you should see the Services screen. If you don't see this, tap the **“Services”** button at the bottom.
      ![Step 2 - Services Screen](/assets/images/how-to-upload-an-image-or-video-step-3.png)
 
@@ -173,9 +173,7 @@ Want to add photos or videos to a service? No problem! Here’s how you can do i
 
 [Back to Table of Contents](#table-of-contents)
 
-# Songs
-
-## How to Quickly Listen to All the Songs Attached to a Service
+## How to Listen to All the Songs in a Service
 
 Want to hear all the songs planned for an upcoming service? Planning Center Services makes this super easy with a built-in playlist feature.
 
@@ -195,5 +193,11 @@ Follow these simple steps:
      ![Step 2 - Play Songs](/assets/images/how-to-quickly-listen-to-all-the-songs-attached-to-a-service-step-2.png)
 
 **Helpful Tip:** The "Play" feature lets Planning Center switch seamlessly between YouTube songs and mp3 songs - no need to jump between apps!
+
+[Back to Table of Contents](#table-of-contents)
+
+# Audio/Visual
+
+This section is coming soon. It will cover audio/visual how-tos for the NHBC Media and Creative Arts teams.
 
 [Back to Table of Contents](#table-of-contents)
